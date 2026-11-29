@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<p align="center"><img src="https://raw.githubusercontent.com/MlkBlk-IT/OpenClaw/main/docs/mlkblk-banner-v2.svg" width="100%" alt="OpenClaw — Malik Belkacemi · MLKBLK-IT" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MlkBlk-IT/OpenClaw/main/docs/mlkblk-banner-v5.svg" width="100%" alt="OpenClaw — Malik Belkacemi · MLKBLK-IT" /></p>
 
 <img src="https://img.shields.io/badge/LAB-ea4335?style=for-the-badge&labelColor=0b1f4d" /> <img src="https://img.shields.io/badge/LM%20Studio-ea4335?style=for-the-badge&labelColor=0b1f4d" /> <img src="https://img.shields.io/badge/Agentic%20AI-4285f4?style=for-the-badge&labelColor=0b1f4d" /> <img src="https://img.shields.io/badge/Methodology%20%2B%20Docs-ea4335?style=for-the-badge&labelColor=0b1f4d" />
 
@@ -29,6 +29,16 @@
 | **What it is** | A **lab** — an architecture methodology, and what a full reset costs. |
 | **What it is not** | Not a server, not an MCP server, not a product you install. **There is nothing to run here.** |
 | **Focus** | LM Studio · local models · agentic AI · methodology + docs |
+
+## What's new — 2026-11-28 — Repository hygiene & unified visuals
+
+| Tag | Change | Evidence |
+|---|---|---|
+| 🔐 security | Full-history secret scan | gitleaks 8.30.1 · all branches · 0 findings |
+| 🧹 privacy | Git history sanitised: author identity → GitHub noreply; local network details redacted | verified on a fresh clone: 0 occurrences |
+| 🛡️ hardening | GitHub secret scanning + push protection enabled | repository settings |
+| 🎨 visuals | Unified MLKBLK banner v5 (same design system as the profile) | `docs/mlkblk-banner-v5.svg` |
+| ⚠️ note | Commit SHAs changed with the history rewrite — re-clone, or `git fetch && git reset --hard origin/<branch>` | — |
 
 ## What it is
 
