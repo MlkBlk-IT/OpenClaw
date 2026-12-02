@@ -30,6 +30,13 @@
 | **What it is not** | Not a server, not an MCP server, not a product you install. **There is nothing to run here.** |
 | **Focus** | LM Studio · local models · agentic AI · methodology + docs |
 
+## What's new — 2026-12-02 — Unified visuals & portfolio sync
+
+| Tag | Change | Evidence |
+|---|---|---|
+| 🎨 ecosystem | Unified profile-hosted MLKBLK banner v5 + MLKBLK-IT ecosystem cross-link | commits `4146683`, `9db189d` (2026-11-30) |
+| 🔄 sync | Portfolio-wide timestamp & status synchronization across all MLKBLK-IT repos | 2026-12-02 |
+
 ## What's new — 2026-11-28 — Repository hygiene & unified visuals
 
 | Tag | Change | Evidence |
